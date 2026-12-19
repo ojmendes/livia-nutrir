@@ -238,7 +238,7 @@
     border-bottom: 1px solid transparent; transition: border-color .2s;
   }
   .topo.rolou { border-bottom-color: var(--borda); }
-  .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
   .marca { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--texto); min-width: 0; }
   .marca-icone {
     width: 42px; height: 42px; border-radius: 13px; background: var(--verde); color: var(--verde-suave);
@@ -247,10 +247,12 @@
   .marca-icone svg { width: 24px; height: 24px; }
   .marca-nome { font-family: var(--fonte-titulo); font-size: 1.12rem; line-height: 1.15; white-space: nowrap; }
   .marca-sub { display: block; font-family: var(--fonte-texto); font-size: .74rem; color: var(--texto-suave); letter-spacing: .04em; margin-top: 2px; }
-  .marca-logo { display: block; height: 44px; width: auto; object-fit: contain; }
-  .rodape-logo { display: inline-flex; align-items: center; text-decoration: none; flex: none; }
-  .rodape-logo img { display: block; height: 60px; width: auto; max-width: 100%; object-fit: contain; }
-  @media (max-width: 379px) { .marca-logo { height: 40px; } }
+  .marca-logo { display: block; height: 56px; width: auto; max-width: 100%; object-fit: contain; }
+  .rodape-logo { display: inline-flex; align-items: center; text-decoration: none; flex: none; max-width: 100%; }
+  .rodape-logo img { display: block; height: 72px; width: auto; max-width: 100%; object-fit: contain; }
+  @media (max-width: 379px) { .marca-logo { height: 50px; } }
+  @media (max-width: 339px) { .marca-logo { height: 46px; } .rodape-logo img { height: 64px; } }
+  @media (min-width: 960px) { .marca-logo { height: 64px; } .nav { min-height: 88px; } }
   .menu { display: none; }
   .nav-acoes { display: flex; align-items: center; gap: 10px; }
   .nav-cta { display: none; }
@@ -607,7 +609,7 @@
 <header class="topo" id="topo">
   <div class="container nav">
     <a class="marca" href="#inicio" aria-label="Livia Carvalho, Nutricionista Clínica, início">
-      <img class="marca-logo" src="proposta-2-horizontal.svg" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="707" height="240">
+      <img class="marca-logo" src="proposta-2-horizontal.svg" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="682" height="217">
     </a>
 
     <nav class="menu" aria-label="Menu principal">
@@ -936,7 +938,7 @@
   <div class="container">
     <div class="rodape-topo">
       <a class="rodape-logo" href="#inicio" aria-label="Livia Carvalho, Nutricionista Clínica, início">
-        <img src="proposta-2-clara.svg" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="707" height="240" loading="lazy" decoding="async">
+        <img src="proposta-2-clara.svg" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="682" height="217" loading="lazy" decoding="async">
       </a>
       <nav class="rodape-links" aria-label="Links do rodapé">
         <a href="#servicos">Áreas de atuação</a>
