@@ -247,6 +247,13 @@
   .marca-icone svg { width: 24px; height: 24px; }
   .marca-nome { font-family: var(--fonte-titulo); font-size: 1.12rem; line-height: 1.15; white-space: nowrap; }
   .marca-sub { display: block; font-family: var(--fonte-texto); font-size: .74rem; color: var(--texto-suave); letter-spacing: .04em; margin-top: 2px; }
+  .marca-logo { display: block; height: 44px; width: auto; max-width: 210px; object-fit: contain; }
+  .rodape-logo {
+    display: inline-flex; align-items: center; background: rgba(250, 248, 243, 0.96);
+    padding: 8px 14px; border-radius: 12px; text-decoration: none; flex: none;
+  }
+  .rodape-logo img { display: block; height: 52px; width: auto; max-width: 100%; object-fit: contain; }
+  @media (max-width: 380px) { .marca-logo { height: 40px; max-width: 180px; } }
   .menu { display: none; }
   .nav-acoes { display: flex; align-items: center; gap: 10px; }
   .nav-cta { display: none; }
@@ -583,10 +590,7 @@
 <header class="topo" id="topo">
   <div class="container nav">
     <a class="marca" href="#inicio" aria-label="Livia Carvalho, Nutricionista Clínica, início">
-      <span class="marca-icone" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 10 6 19 5c0 9-5 14-14 14z"/><path d="M5 19c3-4 6.5-7.5 10.5-10"/></svg>
-      </span>
-      <span class="marca-nome">Livia Carvalho<span class="marca-sub">Nutricionista Clínica</span></span>
+      <img class="marca-logo" src="logo-livia.png" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="552" height="161">
     </a>
 
     <nav class="menu" aria-label="Menu principal">
@@ -900,11 +904,8 @@
 <footer class="rodape">
   <div class="container">
     <div class="rodape-topo">
-      <a class="marca" href="#inicio">
-        <span class="marca-icone" aria-hidden="true" style="background:#2f6650">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 10 6 19 5c0 9-5 14-14 14z"/><path d="M5 19c3-4 6.5-7.5 10.5-10"/></svg>
-        </span>
-        <span class="marca-nome">Livia Filgueiras Carvalho<span class="marca-sub">Nutricionista Clínica · CRN-3 25107</span></span>
+      <a class="rodape-logo" href="#inicio" aria-label="Livia Carvalho, Nutricionista Clínica, início">
+        <img src="logo-livia.png" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="552" height="161" loading="lazy" decoding="async">
       </a>
       <nav class="rodape-links" aria-label="Links do rodapé">
         <a href="#servicos">Áreas de atuação</a>
