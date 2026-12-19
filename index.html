@@ -153,8 +153,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- Ícone da aba (favicon): folha em SVG embutido -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231f4d3c'/%3E%3Cpath d='M8 24C8 14 14 8 24 8c0 10-6 16-16 16z' fill='%23dfeadf'/%3E%3Cpath d='M8 24c4-5 8-9 13-12' stroke='%231f4d3c' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<!-- Ícone da aba (favicon): monograma LC -->
+<link rel="icon" type="image/svg+xml" href="proposta-2-icone.svg">
 
 <style>
   /* =========================================================
@@ -247,13 +247,10 @@
   .marca-icone svg { width: 24px; height: 24px; }
   .marca-nome { font-family: var(--fonte-titulo); font-size: 1.12rem; line-height: 1.15; white-space: nowrap; }
   .marca-sub { display: block; font-family: var(--fonte-texto); font-size: .74rem; color: var(--texto-suave); letter-spacing: .04em; margin-top: 2px; }
-  .marca-logo { display: block; height: 44px; width: auto; max-width: 210px; object-fit: contain; }
-  .rodape-logo {
-    display: inline-flex; align-items: center; background: rgba(250, 248, 243, 0.96);
-    padding: 8px 14px; border-radius: 12px; text-decoration: none; flex: none;
-  }
-  .rodape-logo img { display: block; height: 52px; width: auto; max-width: 100%; object-fit: contain; }
-  @media (max-width: 380px) { .marca-logo { height: 40px; max-width: 180px; } }
+  .marca-logo { display: block; height: 44px; width: auto; object-fit: contain; }
+  .rodape-logo { display: inline-flex; align-items: center; text-decoration: none; flex: none; }
+  .rodape-logo img { display: block; height: 60px; width: auto; max-width: 100%; object-fit: contain; }
+  @media (max-width: 379px) { .marca-logo { height: 40px; } }
   .menu { display: none; }
   .nav-acoes { display: flex; align-items: center; gap: 10px; }
   .nav-cta { display: none; }
@@ -335,13 +332,33 @@
   .sobre-grade { display: grid; gap: 40px; align-items: center; }
   .sobre-visual { position: relative; }
   .sobre-quadro {
-    aspect-ratio: 449 / 539; border-radius: 28px; overflow: hidden; position: relative;
+    aspect-ratio: 5 / 4.4; border-radius: 28px; overflow: hidden; position: relative;
     background: linear-gradient(150deg, #1f4d3c 0%, #2f6650 60%, #3f7a62 100%);
     box-shadow: var(--sombra);
   }
   .sobre-quadro > svg.deco { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .sobre-quadro img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 15%; display: block; }
-  @media (max-width: 959px) { .sobre-visual { width: 100%; max-width: 420px; margin: 0 auto; } }
+  .sobre-quadro img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; object-position: center 15%; display: block;
+  }
+  .monograma.foto-circulo {
+    width: 54%; max-width: 210px; top: 42%;
+    overflow: hidden; background: #2f6650;
+    border: 2px solid rgba(246, 241, 230, .85);
+    box-shadow: 0 0 0 7px rgba(255, 255, 255, .08), 0 14px 30px rgba(8, 30, 22, .28);
+  }
+  /* telas estreitas: quadro mais alto para o círculo da foto não encostar na legenda */
+  @media (max-width: 959px) {
+    .sobre-visual { width: 100%; max-width: 420px; margin: 0 auto; }
+    .sobre-quadro { aspect-ratio: 4 / 4.3; }
+  }
+  @media (max-width: 379px) {
+    .sobre-quadro { aspect-ratio: 4 / 5.2; }
+    .monograma.foto-circulo { width: 58%; top: 39%; }
+  }
+  .monograma.foto-circulo::before {
+    inset: 5px; border-color: rgba(246, 241, 230, .55); z-index: 1; pointer-events: none;
+  }
   .moldura {
     position: absolute; inset: 14px; border: 1px solid rgba(255,255,255,.28); border-radius: 20px; pointer-events: none;
   }
@@ -590,7 +607,7 @@
 <header class="topo" id="topo">
   <div class="container nav">
     <a class="marca" href="#inicio" aria-label="Livia Carvalho, Nutricionista Clínica, início">
-      <img class="marca-logo" src="logo-livia.png" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="552" height="161">
+      <img class="marca-logo" src="proposta-2-horizontal.svg" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="707" height="240">
     </a>
 
     <nav class="menu" aria-label="Menu principal">
@@ -730,7 +747,21 @@
     <div class="container sobre-grade">
       <div class="sobre-visual reveal">
         <div class="sobre-quadro">
-          <img src="foto-livia.jpg" alt="Livia Filgueiras Carvalho, nutricionista clínica" width="449" height="539" loading="lazy" decoding="async">
+          <svg class="deco" viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="200" cy="220" r="170" fill="#ffffff" opacity=".05"/>
+            <circle cx="200" cy="220" r="125" fill="#ffffff" opacity=".05"/>
+            <path d="M40 440c20-70 60-110 120-130-4 64-44 108-120 130z" fill="#ffffff" opacity=".08"/>
+            <path d="M360 60c-14 52-46 84-96 96 6-50 40-82 96-96z" fill="#ffffff" opacity=".08"/>
+            <circle cx="338" cy="400" r="22" fill="#c98a5b" opacity=".55"/>
+          </svg>
+          <div class="moldura" aria-hidden="true"></div>
+          <div class="monograma foto-circulo">
+            <img src="foto-livia.jpg" alt="Livia Filgueiras Carvalho, nutricionista clínica" width="449" height="539" loading="lazy" decoding="async">
+          </div>
+          <div class="sobre-legenda" aria-hidden="true">
+            <strong>Livia Filgueiras Carvalho</strong>
+            <span>Nutricionista Clínica · CRN-3 25107</span>
+          </div>
         </div>
       </div>
       <div class="sobre-texto reveal">
@@ -905,7 +936,7 @@
   <div class="container">
     <div class="rodape-topo">
       <a class="rodape-logo" href="#inicio" aria-label="Livia Carvalho, Nutricionista Clínica, início">
-        <img src="logo-livia.png" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="552" height="161" loading="lazy" decoding="async">
+        <img src="proposta-2-clara.svg" alt="Livia Carvalho - Nutricionista Clínica CRN-3 25107" width="707" height="240" loading="lazy" decoding="async">
       </a>
       <nav class="rodape-links" aria-label="Links do rodapé">
         <a href="#servicos">Áreas de atuação</a>
