@@ -70,6 +70,24 @@
       "description": "Atendimento em nutrição clínica na Vila Mariana (São Paulo), em São Caetano do Sul e por teleconsulta online.",
       "medicalSpecialty": "DietNutrition",
       "telephone": "+55-11-96711-5090",
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Domingos de Moraes, 2187, Cj. 310 e 311, bloco Xangai",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "postalCode": "04035-000",
+          "addressCountry": "BR"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "Avenida Goiás, 1800, sala 202, Barcelona",
+          "addressLocality": "São Caetano do Sul",
+          "addressRegion": "SP",
+          "postalCode": "09550-050",
+          "addressCountry": "BR"
+        }
+      ],
       "founder": {
         "@id": "#livia-carvalho"
       },
@@ -459,6 +477,7 @@
   .local .pino svg { width: 20px; height: 20px; }
   .local strong { display: block; color: #fff; font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.12rem; }
   .local span { color: #d8e5d8; font-size: .92rem; }
+  .local > div { min-width: 0; overflow-wrap: break-word; }
   .local a { display: inline-flex; align-items: center; min-height: 32px; margin-top: 4px; color: #fff; font-size: .88rem; font-weight: 600; }
 
   /* Rodapé */
@@ -905,18 +924,18 @@
               <span class="pino" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg></span>
               <div>
                 <strong>Vila Mariana</strong>
-                <span>São Paulo, SP</span><br>
-                <!-- AJUSTAR: endereço completo do consultório na Vila Mariana e link do Google Maps. -->
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=Vila+Mariana%2C+S%C3%A3o+Paulo%2C+SP" target="_blank" rel="noopener">Ver no mapa →</a>
+                <span>Rua Domingos de Moraes, 2187, Cj. 310 e 311, bloco Xangai</span><br>
+                <span>Vila Mariana, São Paulo, SP, CEP 04035-000</span><br>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Domingos+de+Moraes%2C+2187%2C+Cj.+310+e+311%2C+bloco+Xangai%2C+Vila+Mariana%2C+S%C3%A3o+Paulo%2C+SP%2C+04035-000" target="_blank" rel="noopener">Ver no mapa →</a>
               </div>
             </div>
             <div class="local reveal">
               <span class="pino" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg></span>
               <div>
                 <strong>São Caetano do Sul</strong>
-                <span>São Paulo, SP</span><br>
-                <!-- AJUSTAR: endereço completo do consultório em São Caetano do Sul e link do Google Maps. -->
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=S%C3%A3o+Caetano+do+Sul%2C+SP" target="_blank" rel="noopener">Ver no mapa →</a>
+                <span>Avenida Goiás, 1800, sala 202, Barcelona</span><br>
+                <span>São Caetano do Sul, SP, CEP 09550-050</span><br>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Goi%C3%A1s%2C+1800%2C+sala+202%2C+Barcelona%2C+S%C3%A3o+Caetano+do+Sul%2C+SP%2C+09550-050" target="_blank" rel="noopener">Ver no mapa →</a>
               </div>
             </div>
             <div class="local reveal">
